@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería con Imágenes de Internet</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            padding: 20px;
+        }
+        h1{
+            text-align: center;
+        }
+        .grid{
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .card{
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+        .card img{
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .card p{
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Galería — Imágenes de Internet</h1>
+
+    <div class="grid">
+
+        <!-- Imagen 1 (reemplaza esta URL por cualquier imagen que encuentres) -->
+        <div class="card">
+            <img src="https://i.imgur.com/8Km9tLL.jpg" alt="Imagen 1">
+            <p>Ejemplo 1: imagen de internet</p>
+        </div>
+
+        <!-- Imagen 2 -->
+        <div class="card">
+            <img src="https://i.imgur.com/AdK7M9f.jpeg" alt="Imagen 2">
+            <p>Ejemplo 2: imagen de internet</p>
+        </div>
+
+        <!-- Imagen 3 -->
+        <div class="card">
+            <img src="https://i.imgur.com/zYIlgBl.jpeg" alt="Imagen 3">
+            <p>Ejemplo 3: imagen de internet</p>
+        </div>
+
+        <!-- Imagen 4 -->
+        <div class="card">
+            <img src="https://i.imgur.com/qIufhof.jpeg" alt="Imagen 4">
+            <p>Ejemplo 4: imagen de internet</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
